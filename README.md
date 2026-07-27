@@ -5,14 +5,25 @@ Hi, I'm Samantha Ramos, my major is computer information systems. My main focus 
   * Built easy to play games like Pong, Trivia games using JavaScript, coded how to move and function a robot (sphero bot) back in Highschool
   * Learned front-end and back-end developement, SQL, Data Analytics/Data Science, HTML, CSS, Typescript and JavaScript in Tech Talent Pipeline Resident (TTPR)
 
-## Languages and Skills
+<h2 align="center">Languages and Skills</h2>
 
- ![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=samnramos&hide_progress=true&theme=tokyonight)
+<p align="center">
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=samnramos&hide_progress=true&theme=>
 
-## More of my Repos
+<h2 align="center">More of my Repos</h2>
 
- [![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=samnramos&repo=bus-breakdown-and-delays-data&theme=tokyonight)](https://github.com/samnramos/bus-breakdown-and-delays-data)
+<p align="center">
+  samnramos/bus-breakdown-and-delays-data">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=samnramos&repo=bus-breakelays-data&theme=tokyonight
+  </a>
+  samnramos/Airline-Reservation-System">
+    ://github-stats-extended.vercel.app/api/pin/?username=samnramos&repo=Airline-Reservation-System&theme=tokyonight" />
+  </a>
+</p>
 
- [![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=samnramos&repo=Airline-Reservation-System&theme=tokyonight)](https://github.com/samnramos/Airline-Reservation-System)
-
- [![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=samnramos&repo=Painting-Company&theme=tokyonight)](https://github.com/samnramos/Painting-Company)
+<p align="center">
+  samnramos/Painting-Company">
+    ://github-stats-extended.vercel.app/api/pin/?username=samnramos&repo=Painting-Company&theme=tokyonight" />
+  </a>
+</p>
